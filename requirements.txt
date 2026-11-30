@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+catboost
+scikit-learn
+pandas
+numpy
+joblib
+pydantic
